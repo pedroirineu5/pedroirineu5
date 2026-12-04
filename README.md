@@ -6,6 +6,7 @@
   <tr>
     <td colspan="2" align="center">
       <h3>🚀 A CS student from Brazil, trying to be a true developer</h3>
+      <div class="tenor-gif-embed" data-postid="10967903718794446024" data-share-method="host" data-aspect-ratio="0.688755" data-width="100%"><a href="https://tenor.com/view/simon-gurren-laggan-tengen-toppa-gurren-laggan-anahori-shimon-star-walking-gif-10967903718794446024">Simon Gurren Laggan Sticker</a>from <a href="https://tenor.com/search/simon-stickers">Simon Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
       <p>📫 How to reach me: <b>pedrohenriqueirineu@gmail.com</b></p>
     </td>
   </tr>
