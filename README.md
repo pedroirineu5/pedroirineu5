@@ -8,7 +8,7 @@ Building things with Python, learning something new every day,
 and trying to become a better developer.
 
 <img
-  src="https://media.tenor.com/mDXSUmFtxMgAAAAj/simon-gurren-laggan.gif"
+  src="https://media.tenor.com/mDXSUmFtxMgAAAAi/simon-gurren-laggan.gif"
   alt="Simon walking through the stars — Gurren Lagann"
   width="180"
 />
