@@ -25,9 +25,8 @@ and trying to become a better developer.
 
 - 🎓 Computer Science student from Brazil.
 - 🐍 Backend developer working with **Python, Django and Django REST Framework**.
-- 🛠️ Interested in APIs, automation, data and software quality.
+- 🛠️ Interested in APIs, automation, data science and software quality.
 - 📚 Always learning and looking for new challenges.
-- 🎲 RPG enthusiast exploring how technology can help tabletop players.
 
 ---
 
